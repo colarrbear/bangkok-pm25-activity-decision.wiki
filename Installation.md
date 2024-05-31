@@ -27,9 +27,9 @@ macOS:
 ### 5. Configuration:
 Create a config.py  (see the example of config.py in config.py.example)
 
-### 6. [to see the visualiztion, 
+### 6. to see the visualiztion, 
 please run both ```python app.py```  and ```openapi-to-graphql --cors openapi/pm25_act_decision.yaml``` together, 
-then click at html directory > x.html (select in your own choice) then select any browser to see the visualization]
+then click at html directory > x.html (select in your own choice) then select any browser to see the visualization
 
 ### 7. 
 
