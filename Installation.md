@@ -27,13 +27,11 @@ macOS:
 ### 5. Configuration:
 Create a config.py  (see the example of config.py in config.py.example)
 
-### 6. to see the visualiztion, 
+### 6. To see the visualiztion, 
 please run both ```python app.py```  and ```openapi-to-graphql --cors openapi/pm25_act_decision.yaml``` together, 
 then click at html directory > x.html (select in your own choice) then select any browser to see the visualization
 
-### 7. 
-
-### To see Endpoint:
+### 7. To see Endpoint:
 
 http://127.0.0.1:8080/PMDecision/ui/#/
 
