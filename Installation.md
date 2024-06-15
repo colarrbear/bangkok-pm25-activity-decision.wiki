@@ -12,9 +12,9 @@ Windows:
 
 macOS:
 
-``` python3 -m venv env```
+```python3 -m venv env```
 
-``` source env/bin/activate```
+```source env/bin/activate```
 
 ### 3. Install required libraries:
 
